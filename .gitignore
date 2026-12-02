@@ -1,0 +1,18 @@
+
+# Generated logs
+/logs/*
+!/logs/.gitkeep
+
+# Generated reports
+/reports/*
+!/reports/.gitkeep
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store
