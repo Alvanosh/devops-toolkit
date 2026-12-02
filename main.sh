@@ -12,6 +12,7 @@ source modules/processes.sh
 source modules/memory.sh
 source modules/network.sh
 source reports/health.sh
+source modules/docker-monitoring.sh
 show_menu()
 {
     echo "========================================"
@@ -26,7 +27,8 @@ show_menu()
     echo "7. Service Management"
     echo "8. User Management"
     echo "9. System Health Report"
-    echo "10. exit"
+    echo "10. Dcoker Monitoring"
+    echo "11. exit"
         echo "========================================"
 }
 
@@ -82,8 +84,14 @@ do
             system_health_report
             ;;
 
-        10)
-            echo "Exiting DevOps Toolkit. Goodbye!"
+        10) 
+             echo "Docker-monitoring selected"
+            docker_monitoring
+            ;;
+
+
+
+        11)    echo "Exiting DevOps Toolkit. Goodbye!"
             break
             ;;
 
